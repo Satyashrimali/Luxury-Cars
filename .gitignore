@@ -1,3 +1,5 @@
 node_modules/
 brush-teeth-bear/out/*
 !brush-teeth-bear/out/brush-teeth-bear.mp4
+red-car-colours/out/*
+!red-car-colours/out/red-car-colours.mp4

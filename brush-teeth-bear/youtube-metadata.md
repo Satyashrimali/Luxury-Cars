@@ -23,9 +23,8 @@ Perfect for toddlers, preschoolers and kids learning healthy habits.
 ```
 
 ## Tags
-(Paste into the Tags box, comma-separated. About 400 characters, under the 500 limit.)
 ```
-brush your teeth, brushing teeth for kids, little bear, bedtime routine, bedtime for kids, kids cartoon, cartoon for kids, toddler videos, preschool learning, healthy habits for kids, good habits, teeth brushing, dental care for kids, kids shorts, nursery, goodnight, bedtime story, animated shorts, kids animation, learning videos for toddlers, kindergarten, cute bear cartoon
+brush your teeth, kids cartoon, bedtime routine, healthy habits for kids
 ```
 
 ## Upload settings checklist
